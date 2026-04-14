@@ -1,0 +1,165 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #74ebd5, #acb6e5);
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Login */
+.login {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  text-align: center;
+}
+
+/* Container */
+.container {
+  width: 700px;
+  background: #ffffffcc;
+  backdrop-filter: blur(10px);
+  padding: 20px;
+  border-radius: 20px;
+}
+
+/* Top */
+.top-bar {
+  display: flex;
+  gap: 10px;
+}
+
+.controls {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+input, select, button {
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+}
+
+button {
+  background: #6c63ff;
+  color: white;
+  cursor: pointer;
+}
+
+b.boards {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.boards div {
+  flex: 1;
+}
+
+/* tarefas */
+li {
+  padding: 10px;
+  margin-top: 8px;
+  border-radius: 10px;
+  font-size: 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+  color: #333;
+}
+
+/* concluído menor e claro */
+#done li {
+  font-size: 12px;
+  background: #ffffff;
+  color: #333;
+  opacity: 0.8;
+}
+/* prioridade */
+.alta { border-left: 4px solid #ff6b6b; }
+.media { border-left: 4px solid #feca57; }
+.baixa { border-left: 4px solid #1dd1a1; }
+
+/* botões */
+button {
+  font-size: 12px;
+}
+
+/* Tarefas */
+li {
+  padding: 10px;
+  margin-top: 8px;
+  border-radius: 10px;
+  font-size: 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Prioridades suaves */
+.alta { border-left: 4px solid #ff6b6b; }
+.media { border-left: 4px solid #feca57; }
+.baixa { border-left: 4px solid #1dd1a1; }
+
+#done li {
+  font-size: 12px;
+  background: #ffffff; /* fundo branco */
+  color: #333; /* texto escuro */
+  opacity: 1;
+  padding: 6px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+/* deixar os botões menores no concluído */
+#done li button {
+  padding: 3px 6px;
+  font-size: 10px;
+}
+
+/* Dark mode */
+@media (prefers-color-scheme: dark) {
+  body {
+    background: linear-gradient(135deg, #232526, #414345);
+  }
+
+  .container {
+    background: #2c2c2c;
+    color: white;
+  }
+
+  input, select {
+    background: #444;
+    color: white;
+  }
+}
+.move-emoji {
+  position: absolute;
+  font-size: 20px;
+  animation: fly 0.6s ease forwards;
+}
+
+@keyframes fly {
+  0% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-30px);
+  }
+}
+button {
+  padding: 6px 8px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.8;
+}

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>To-Do List</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="loginScreen" class="login">
+  <h2>Bem-vindo 👋</h2>
+  <input type="text" id="username" placeholder="Digite seu nome">
+  <button onclick="login()">Entrar</button>
+</div>
+
+<div class="container" id="app" style="display:none;">
+  <h1 id="welcome"></h1>
+
+  <div class="top-bar">
+    <input type="text" id="taskInput" placeholder="Nova tarefa...">
+    <input type="datetime-local" id="dateTime">
+  </div>
+
+  <div class="controls">
+    <select id="priority">
+      <option value="baixa">Baixa</option>
+      <option value="media">Média</option>
+      <option value="alta">Alta</option>
+    </select>
+
+    <input type="color" id="taskColor">
+
+    <button onclick="addTask()">+</button>
+  </div>
+
+  <select id="filter" onchange="render()">
+    <option value="todas">Todas</option>
+    <option value="alta">Alta</option>
+    <option value="media">Média</option>
+    <option value="baixa">Baixa</option>
+  </select>
+
+  <div class="boards">
+    <div>
+      <h3>A Fazer</h3>
+      <ul id="todo"></ul>
+    </div>
+
+    <div>
+      <h3>Andamento</h3>
+      <ul id="doing"></ul>
+    </div>
+
+    <div>
+      <h3>Concluído</h3>
+      <ul id="done"></ul>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
